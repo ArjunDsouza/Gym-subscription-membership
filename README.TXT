@@ -1,12 +1,30 @@
-------------------------------------------------------------------------
-This is the project README file. Here, you should describe your project.
-Tell the reader (someone who does not know anything about this project)
-all they need to know. The comments should usually include at least:
-------------------------------------------------------------------------
+Gym Membership Management System
+A Java Swing-based Gym Membership Management System developed using BlueJ.
 
-PROJECT TITLE:
-PURPOSE OF PROJECT:
-VERSION or DATE:
-HOW TO START THIS PROJECT:
-AUTHORS:
-USER INSTRUCTIONS:
+Project Description
+
+This application manages gym members and their membership plans through a graphical user interface. It supports regular and premium memberships and provides features for member registration, membership activation and deactivation, attendance tracking, membership upgrades, discount calculation, and payment management.
+
+ Features
+
+- Register regular and premium members
+- Activate and deactivate memberships
+- Mark member attendance
+- Upgrade membership plans
+- Calculate membership discounts
+- Manage membership payments
+- Display and manage member records
+- Save and retrieve member information using file handling
+
+ Technologies Used
+
+- Java
+- Java Swing
+- BlueJ
+- Object-Oriented Programming
+- File Handling
+
+ Project Status
+
+Completed academic project.
+
